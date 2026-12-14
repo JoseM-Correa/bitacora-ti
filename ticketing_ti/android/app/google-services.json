@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "181848178524",
+    "project_id": "bitacora-ti-7d03f",
+    "storage_bucket": "bitacora-ti-7d03f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181848178524:android:273ac21a232f0081ad4b99",
+        "android_client_info": {
+          "package_name": "com.example.ticketing_ti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIe6LmAE4RwPuai1mbw94L_pKQbiuYbFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
